@@ -333,7 +333,7 @@ console.log("Average is: " + result)
 
 ---
 
-## 12. Viva Explanation Section
+## 12. Basic Explanation 
 
 ### Q1: How is the LLM used in this project?
 
